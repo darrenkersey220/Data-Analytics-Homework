@@ -1,0 +1,17 @@
+Assignment 1
+Name: Darren Kersey
+
+Background:
+    I have some prior experience with C++, Java, Python, and object-oriented programming
+    during my first few years of undergrad. My major used to be in Computer Science before
+    I changed it to Biomedical Science. However, I am very rusty and would have to do a bit
+    of review to get the hang of it again. I also took a Biostatistics course during Winter
+    2026 where I did homework assignments that required me to code in R, another object-
+    oriented language.
+Goals:
+    My goals for this class are to improve my coding skills and to master the fundamentals
+    of collecting and analyzing data so that I can then apply the same concepts into my
+    research career. The fact that tools that use GUIs such as Excel are not able to handle
+    the level of data usage/retrieval that we want seems kind of daunting; however, it also makes
+    motivates me all the more to try to understand how to use tools such as GitHub and IPython/
+    NumPy/SciPy. 
